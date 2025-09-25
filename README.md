@@ -1,36 +1,155 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# 🎨 AI Prompt Gallery - Promptly
 
-## Getting Started
+AI Prompt Gallery, yaratıcı AI promptlarını keşfetmek, paylaşmak ve organize etmek için tasarlanmış modern bir web platformudur. Kullanıcılar AI ile ürettikleri görselleri ve kullandıkları promptları görüntüleyebilir, keşfedebilir ve ilham alabilir.
 
-First, run the development server:
+## ✨ Özellikler
 
+### 🏠 Ana Sayfa
+- Pinterest tarzı responsive grid layout
+- AI prompt'ları ve görselleri keşfetme
+- Örnek prompt koleksiyonu
+
+### 🔍 Keşfet Sayfası
+- Gelişmiş arama ve filtreleme
+- Kategori bazlı filtreleme (Digital Art, Nature, Portrait, Architecture, vb.)
+- Tag sistemi ile detaylı arama
+- Sıralama seçenekleri (En Yeni, En Popüler, En Çok İndirilen)
+
+### 📝 Prompt Detay Sayfası
+- Tam prompt metni görüntüleme
+- AI çıktı parametreleri
+- Yorum sistemi
+- Beğeni ve indirme sayaçları
+- Yazar bilgileri
+
+### 👤 Profil Sayfası
+- Örnek kullanıcı profili
+- Prompt koleksiyonu görüntüleme
+- Kullanıcı istatistikleri
+
+### ➕ Prompt Oluşturma
+- Yeni prompt ekleme formu (demo)
+- Görsel yükleme arayüzü
+- Kategori ve tag ekleme
+- AI çıktı bilgileri
+
+## 🛠️ Teknoloji Stack'i
+
+- **Framework:** Next.js 15.5.4 (App Router)
+- **Frontend:** React 19.1.0, TypeScript
+- **Styling:** Tailwind CSS 4.0
+- **UI Components:** Radix UI, Lucide React
+- **Data:** Statik örnek veriler
+
+## 🚀 Kurulum ve Çalıştırma
+
+### Gereksinimler
+- Node.js 18+ 
+- npm, yarn, pnpm veya bun
+
+### Kurulum Adımları
+
+1. **Projeyi klonlayın:**
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <repository-url>
+cd ai-prompt-gallery
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. **Bağımlılıkları yükleyin:**
+```bash
+npm install
+# veya
+yarn install
+# veya
+pnpm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. **Geliştirme sunucusunu başlatın:**
+```bash
+npm run dev
+# veya
+yarn dev
+# veya
+pnpm dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. **Tarayıcınızda açın:**
+[http://localhost:3000](http://localhost:3000) adresine gidin.
 
-## Learn More
+## 📁 Proje Yapısı
 
-To learn more about Next.js, take a look at the following resources:
+```
+src/
+├── app/                    # Next.js App Router sayfaları
+│   ├── page.tsx           # Ana sayfa
+│   ├── explore/           # Keşfet sayfası
+│   ├── profile/           # Profil sayfası
+│   ├── create/            # Prompt oluşturma sayfası
+│   └── prompt/[id]/       # Prompt detay sayfası
+├── components/            # Yeniden kullanılabilir bileşenler
+│   ├── Header.tsx         # Site başlığı
+│   ├── PromptCard.tsx     # Prompt kartı bileşeni
+│   └── ui/                # UI bileşenleri
+└── lib/                   # Yardımcı fonksiyonlar
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎯 Kullanım
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+### Prompt Keşfetme
+1. Ana sayfada veya Keşfet sayfasında prompt'ları görüntüleyin
+2. Arama çubuğunu kullanarak belirli prompt'ları arayın
+3. Kategoriler ve tag'ler ile filtreleme yapın
 
-## Deploy on Vercel
+### Prompt Görüntüleme
+1. "Create" sayfasında örnek prompt oluşturma formunu inceleyin
+2. Prompt başlığı, açıklaması ve tam prompt metnini görüntüleyin
+3. Kategori ve tag'leri keşfedin
+4. AI çıktı bilgilerini inceleyin
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### Profil İnceleme
+1. Profil sayfasında örnek kullanıcı profilini görüntüleyin
+2. Prompt koleksiyonlarını keşfedin
+3. İstatistikleri inceleyin
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## 🔧 Geliştirme Komutları
+
+```bash
+# Geliştirme sunucusu
+npm run dev
+
+# Production build
+npm run build
+
+# Production sunucusu
+npm run start
+
+# Linting
+npm run lint
+```
+
+## 🎨 UI/UX Özellikleri
+
+- **Responsive Design:** Tüm cihazlarda mükemmel görünüm
+- **Dark Theme:** Göz dostu koyu tema
+- **Modern UI:** Temiz ve minimal tasarım
+- **Smooth Animations:** Akıcı geçişler ve animasyonlar
+- **Accessibility:** Erişilebilirlik standartlarına uygun
+
+## 🤝 Katkıda Bulunma
+
+1. Projeyi fork edin
+2. Feature branch oluşturun (`git checkout -b feature/amazing-feature`)
+3. Değişikliklerinizi commit edin (`git commit -m 'Add amazing feature'`)
+4. Branch'inizi push edin (`git push origin feature/amazing-feature`)
+5. Pull Request oluşturun
+
+## 🔗 Faydalı Linkler
+
+- [Next.js Dokümantasyonu](https://nextjs.org/docs)
+- [Tailwind CSS](https://tailwindcss.com/)
+- [Radix UI](https://www.radix-ui.com/)
+- [Lucide React](https://lucide.dev/)
+
+---
+
+**Promptly** ile AI prompt'larınızı keşfedin ve ilham alın! 🚀
